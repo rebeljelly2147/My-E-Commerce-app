@@ -220,7 +220,3 @@ This project is licensed under the MIT License.
 - [DummyJSON](https://dummyjson.com/) for the free API
 - [Vite](https://vitejs.dev/) for the blazing-fast build tool
 - [React](https://react.dev/) for the amazing framework
-
----
-
-⭐ Star this repo if you found it helpful!
